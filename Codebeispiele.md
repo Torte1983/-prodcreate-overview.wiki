@@ -1,0 +1,1 @@
+[Beispiel Logdatei durchsuchen](https://mycsharp.de/wbb2/thread.php?postid=95681)
